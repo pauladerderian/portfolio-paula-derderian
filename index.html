@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Paula Derderian | Front-end Developer</title>
+        <meta
+            name="description"
+            content="Portfolio of Paula Derderian, front-end developer with a UX/UI design background, based in Oslo."
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Work+Sans:wght@400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+
+        <!-- Header with navigation -->
+        <header class="header">
+            <nav class="nav" aria-label="Main navigation">
+                <a href="#home" class="nav-logo">Paula Derderian</a>
+                <ul class="nav-links">
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#documents">CV</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main-content">
+            <!-- Hero -->
+            <section id="home" class="hero">
+                <div class="hero-text">
+                    <h1>Front-end developer</h1>
+                    <p>
+                        I'm Paula, a front-end developer with a UX/UI design
+                        background, based in Oslo.
+                    </p>
+                    <a href="#projects" class="btn">See my projects</a>
+                </div>
+                <img
+                    src="images/paula.webp"
+                    alt="Portrait of Paula Derderian"
+                    class="hero-img"
+                />
+            </section>
+
+            <!-- Projects: the cards are created by js/main.js -->
+            <section id="projects" class="projects">
+                <h2>Selected projects</h2>
+                <ul id="project-list" class="project-list"></ul>
+            </section>
+
+            <!-- About -->
+            <section id="about" class="about">
+                <h2>About me</h2>
+                <p>
+                    I'm a front-end developer with a background in UX/UI design,
+                    based in Oslo. I like building websites that look good and
+                    are easy to use. My design background helps me think about
+                    the user first, and code lets me bring those designs to
+                    life.
+                </p>
+                <p>
+                    I'm studying Front-end Development at Noroff and I'm open to
+                    internships and junior roles. Outside of coding, you'll find
+                    me at pilates or at a concert.
+                </p>
+
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Git &amp; GitHub</li>
+                    <li>Responsive design</li>
+                    <li>Accessibility</li>
+                    <li>Figma</li>
+                    <li>UX/UI</li>
+                </ul>
+
+                <p class="languages">
+                    Spanish (native) · English (fluent) · Norwegian (B1)
+                </p>
+
+                <p>
+                    See my design work in my
+                    <a
+                        href="https://pauladerderian.com"
+                        target="_blank"
+                        rel="noopener"
+                        >UX/UI portfolio</a
+                    >.
+                </p>
+            </section>
+
+            <!-- CV and cover letter -->
+            <section id="documents" class="documents">
+                <h2>CV and cover letter</h2>
+                <div class="documents-links">
+                    <a
+                        href="files/cv-paula-derderian.pdf"
+                        class="btn"
+                        target="_blank"
+                        rel="noopener"
+                        >View my CV</a
+                    >
+                    <a
+                        href="files/cover-letter-paula-derderian.pdf"
+                        class="btn btn-outline"
+                        target="_blank"
+                        rel="noopener"
+                        >View my cover letter</a
+                    >
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer / contact -->
+        <footer id="contact" class="footer">
+            <h2>Let's connect!</h2>
+            <a href="mailto:pauladerderianj@gmail.com" class="footer-email"
+                >pauladerderianj@gmail.com</a
+            >
+            <ul class="footer-links">
+                <li>
+                    <a
+                        href="https://www.linkedin.com/in/pauladerderianjuarez/"
+                        target="_blank"
+                        rel="noopener"
+                        >LinkedIn</a
+                    >
+                </li>
+                <li>
+                    <a
+                        href="https://github.com/pauladerderian"
+                        target="_blank"
+                        rel="noopener"
+                        >GitHub</a
+                    >
+                </li>
+                <li>
+                    <a
+                        href="https://pauladerderian.com"
+                        target="_blank"
+                        rel="noopener"
+                        >UX/UI portfolio</a
+                    >
+                </li>
+            </ul>
+        </footer>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
