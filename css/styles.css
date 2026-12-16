@@ -1,0 +1,467 @@
+/* =========================================================
+    PORTFOLIO - PAULA DERDERIAN
+    Mobile first: base styles are for mobile,
+    then tablet (768px+) and desktop (1024px+).
+
+    1. Variables
+    2. Base
+    3. Buttons
+    4. Header and navigation
+    5. Hero
+    6. Sections (shared)
+    7. Project cards
+    8. About
+    9. CV and cover letter
+    10. Footer
+    11. Tablet
+    12. Desktop
+   ========================================================= */
+
+/* ========== 1. VARIABLES ========== */
+
+:root {
+    /* Colours (same palette as my UX/UI portfolio) */
+    --bg: #131a18;
+    --surface: #252b29;
+    --accent: #dbff00;
+    --text: #fefff9;
+    --text-muted: #bdc3c1;
+
+    /* Fonts */
+    --font-heading: "Hammersmith One", sans-serif;
+    --font-body: "Work Sans", sans-serif;
+
+    /* Shapes and spacing */
+    --radius: 16px;
+    --radius-pill: 999px;
+    --page-width: 1200px;
+}
+
+/* ========== 2. BASE ========== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* nav links scroll smoothly to each section */
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: var(--accent);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+/* Visible focus for keyboard navigation */
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Text for screen readers only, hidden on screen */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100%;
+    left: 16px;
+    background-color: var(--accent);
+    color: var(--bg);
+    padding: 8px 16px;
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 16px;
+}
+
+/* ========== 3. BUTTONS ========== */
+
+.btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--bg);
+    border: 2px solid var(--accent);
+    border-radius: var(--radius-pill);
+    padding: 10px 24px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--accent);
+}
+
+/* Second style: outline (used next to a normal button) */
+.btn-outline {
+    background-color: transparent;
+    color: var(--accent);
+}
+
+.btn-outline:hover {
+    background-color: var(--accent);
+    color: var(--bg);
+}
+
+/* ========== 4. HEADER AND NAVIGATION ========== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 16px;
+    background-color: var(--bg);
+}
+
+/* The lime bar */
+.nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--accent);
+    border-radius: var(--radius);
+    padding: 12px 24px;
+    max-width: var(--page-width);
+    margin: 0 auto;
+}
+
+.nav a {
+    color: var(--bg);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.nav-logo img {
+    height: 40px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+}
+
+.nav :focus-visible {
+    outline-color: var(--bg); /* dark outline on the lime bar */
+}
+
+/* ========== 5. HERO ========== */
+
+.hero {
+    display: flex;
+    flex-direction: column-reverse; /* photo above the text on mobile */
+    align-items: center;
+    gap: 32px;
+    padding: 48px 16px;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.hero p {
+    color: var(--text-muted);
+    max-width: 480px;
+}
+
+.hero-img {
+    width: 220px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--radius);
+    filter: grayscale(100%); /* black and white, like my UX/UI portfolio */
+}
+
+/* ========== 6. SECTIONS (SHARED) ========== */
+
+.projects,
+.about,
+.documents,
+.footer {
+    padding: 48px 16px;
+    max-width: var(--page-width);
+    margin: 0 auto;
+}
+
+.projects h2,
+.about h2,
+.documents h2,
+.footer h2 {
+    color: var(--accent);
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+/* Section anchors land below the sticky header */
+section {
+    scroll-margin-top: 120px;
+}
+
+/* Pills: project tags and skills */
+.project-tags,
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags li,
+.skills li {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    border-radius: var(--radius-pill);
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* ========== 7. PROJECT CARDS (created by js/main.js) ========== */
+
+.project-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--surface);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.project-content {
+    flex: 1; /* pushes the buttons to the bottom, so all cards line up */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+}
+
+.project-content h3 {
+    font-size: 1.3rem;
+}
+
+.project-course {
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.project-teaser {
+    color: var(--text-muted);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+}
+
+/* Message if the projects can't be shown */
+.project-error {
+    color: var(--text-muted);
+    text-align: center;
+}
+
+/* ========== 8. ABOUT ========== */
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 16px;
+}
+
+.about p {
+    max-width: 680px;
+}
+
+.about .skills {
+    justify-content: center;
+    margin: 8px 0;
+}
+
+.languages {
+    color: var(--text-muted);
+}
+
+/* ========== 9. CV AND COVER LETTER ========== */
+
+.documents-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+/* ========== 10. FOOTER ========== */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    border-top: 1px solid var(--surface);
+    text-align: center;
+}
+
+.footer h2 {
+    margin-bottom: 0;
+}
+
+.footer-email {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+}
+
+/* =========================== 11. TABLET (768px+) =========================== */
+
+@media (min-width: 768px) {
+    .nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .documents-links {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+/* =========================== 12. DESKTOP (1024px+) =========================== */
+
+@media (min-width: 1024px) {
+    .hero {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 96px 40px;
+        text-align: left;
+    }
+
+    .hero-text {
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero-img {
+        width: 300px;
+    }
+
+    .projects,
+    .about,
+    .documents,
+    .footer {
+        padding: 80px 40px;
+    }
+
+    .projects h2,
+    .about h2,
+    .documents h2,
+    .footer h2 {
+        font-size: 2rem;
+    }
+
+    .project-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .btn {
+        transition: none;
+    }
+}
