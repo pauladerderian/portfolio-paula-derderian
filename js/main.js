@@ -21,7 +21,7 @@ const projects = [
         imageAlt: "Rainy Days product list loaded from the API",
         tags: ["JavaScript", "API", "HTML", "CSS"],
         github: "https://github.com/pauladerderian/rainy-days-paula-derderian",
-        live: "https://pauladerderian.github.io/rainy-days-paula-derderian/checkout/index.html",
+        live: "https://pauladerderian.github.io/rainy-days-paula-derderian/category/women.html",
     },
     {
         title: "Community Science Museum",
